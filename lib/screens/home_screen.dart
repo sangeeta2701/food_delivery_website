@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:food_ordering_website/head/header_section.dart';
+import 'package:food_ordering_website/head/my_drawer.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -11,9 +13,15 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return const Scaffold(
+      drawer: MyDrawer(),
       body: SingleChildScrollView(
         child: SafeArea(child: Column(
-          children: [],
+          children: [
+            //header
+            HeaderSection()
+            //bosy
+            //footer
+          ],
         )),
       ),
     );

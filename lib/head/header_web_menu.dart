@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:food_ordering_website/head/widgets/menu_items.dart';
 
 class HeaderWebMenu extends StatelessWidget {
   const HeaderWebMenu({super.key});
@@ -16,16 +17,5 @@ class HeaderWebMenu extends StatelessWidget {
     );
   }
 
-  Padding menuItems(  name) {
-    return Padding(
-      padding: const EdgeInsets.only(right: 20),
-      child: InkWell(
-          onTap: () {},
-          child: Text(
-            name,
-            style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
-          ),
-        ),
-    );
-  }
+ 
 }

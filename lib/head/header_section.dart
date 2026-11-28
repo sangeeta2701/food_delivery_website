@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:food_ordering_website/head/header.dart';
+import 'package:food_ordering_website/head/header_content.dart';
 import 'package:food_ordering_website/utils/app_color.dart';
 
 class HeaderSection extends StatelessWidget {
@@ -22,6 +23,7 @@ class HeaderSection extends StatelessWidget {
               children: [
                 // Hrader icon and name
                 Header(),
+                HeaderContent(),
               ],
             ),
           )
