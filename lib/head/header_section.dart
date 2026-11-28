@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:food_ordering_website/head/header.dart';
 import 'package:food_ordering_website/head/header_content.dart';
+import 'package:food_ordering_website/head/mobile_header_content.dart';
+import 'package:food_ordering_website/screens/responsive.dart';
 import 'package:food_ordering_website/utils/app_color.dart';
 
 class HeaderSection extends StatelessWidget {
@@ -19,11 +21,12 @@ class HeaderSection extends StatelessWidget {
             constraints: BoxConstraints(
               maxWidth: 1233,
             ),
-            child: const Column(
+            child:  Column(
               children: [
                 // Hrader icon and name
                 Header(),
-                HeaderContent(),
+                Responsive.isDesktop(context)?
+                HeaderContent():MobileHeaderContent()
               ],
             ),
           )
