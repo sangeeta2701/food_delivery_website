@@ -11,20 +11,23 @@ class ProductDetails extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return InkWell(
-      onTap: press,
-      child: Column(
-        children: [
-          Expanded(child: 
-          Container(
-            decoration: BoxDecoration(
-              color: lightThemeColor,
-              borderRadius: BorderRadius.circular(16),
-            ),
-          child: Image.network(product.image,fit: BoxFit.contain,),),),
-          height12,
-          AutoSizeText(product.title, maxLines: 1,minFontSize: 14,style: TextStyle(fontSize: 15),)
-        ],
+    return Padding(
+      padding: const EdgeInsets.all(12.0),
+      child: InkWell(
+        onTap: press,
+        child: Column(
+          children: [
+            Expanded(child: 
+            Container(
+              decoration: BoxDecoration(
+                color: lightThemeColor,
+                borderRadius: BorderRadius.circular(16),
+              ),
+            child: Image.network(product.image,fit: BoxFit.contain,),),),
+            height12,
+            AutoSizeText(product.title, maxLines: 1,minFontSize: 14,style: TextStyle(fontSize: 15),)
+          ],
+        ),
       ),
     );
   }
