@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:food_ordering_website/body/widgets/product_items.dart';
+import 'package:food_ordering_website/body/widgets/send_feedback.dart';
 import 'package:food_ordering_website/screens/responsive.dart';
 import 'package:food_ordering_website/utils/app_color.dart';
+import 'package:food_ordering_website/utils/sizedBox.dart';
 
 class BodySection extends StatelessWidget {
   const BodySection({
@@ -21,7 +23,9 @@ class BodySection extends StatelessWidget {
         padding: const EdgeInsets.symmetric(vertical: 30, horizontal: 20),
         child: Column(
           children: [
-            Responsive(desktop: ProductItems(crossAxisCount: 4, aspectRation: 1.1), mobile: ProductItems(crossAxisCount:size.width<650? 2: 3, aspectRation: size.width<650? 0.75:1.1))
+            Responsive(desktop: ProductItems(crossAxisCount: 4, aspectRation: 1.1), mobile: ProductItems(crossAxisCount:size.width<650? 2: 3, aspectRation: size.width<650? 0.75:1.1)),
+            height40,
+           SendFeedbak(),
           ],
         ),
       ),
